@@ -81,13 +81,6 @@ pytest tests/ -v
 
 ---
 
-## 🗺️ O que eu faria diferente hoje
-
-- [ ] Abrir o navegador **uma vez** (em modo *headless*) e reaproveitar para todos os CNPJs
-- [ ] **Esperas explícitas** (`WebDriverWait`) e seletores mais estáveis que XPath absoluto
-- [ ] Gravar com o módulo `csv` (cabeçalho e uma linha por empresa) e registrar os erros em vez de ignorá-los
-- [ ] Receber o CNPJ puro, montar o *slug* automaticamente e respeitar um intervalo entre as consultas
-
 > ⚖️ Uso educacional. Respeite os termos de uso do portal e a LGPD ao tratar os dados coletados.
 
 ---
